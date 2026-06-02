@@ -1,0 +1,55 @@
+// src/styles/variables.scss
+
+// 颜色系统
+$primary-50: #f0f9f0;
+$primary-100: #dcf2dc;
+$primary-200: #bce5bc;
+$primary-300: #8bd18b;
+$primary-400: #4caf50;
+$primary-500: #3d8b40;
+$primary-600: #337035;
+$primary-700: #2d5a2f;
+$primary-800: #274928;
+$primary-900: #213c22;
+
+$accent-50: #fefce8;
+$accent-100: #fef9c3;
+$accent-200: #fef08a;
+$accent-300: #fde047;
+$accent-400: #facc15;
+$accent-500: #eab308;
+$accent-600: #ca8a04;
+$accent-700: #a16207;
+$accent-800: #854d0e;
+$accent-900: #713f12;
+
+// 渐变
+$gradient-primary: linear-gradient(135deg, $primary-400 0%, $accent-400 100%);
+$gradient-glass: linear-gradient(
+  135deg,
+  rgba(255, 255, 255, 0.1) 0%,
+  rgba(255, 255, 255, 0.05) 100%
+);
+
+// 阴影
+$shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+$shadow-md:
+  0 4px 6px -1px rgb(0 0 0 / 0.1),
+  0 2px 4px -2px rgb(0 0 0 / 0.1);
+$shadow-lg:
+  0 10px 15px -3px rgb(0 0 0 / 0.1),
+  0 4px 6px -4px rgb(0 0 0 / 0.1);
+$shadow-xl:
+  0 20px 25px -5px rgb(0 0 0 / 0.1),
+  0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+// 边框圆角
+$radius-sm: 0.375rem;
+$radius-md: 0.5rem;
+$radius-lg: 0.75rem;
+$radius-xl: 1rem;
+
+// 动画时长
+$duration-fast: 150ms;
+$duration-normal: 300ms;
+$duration-slow: 500ms;
